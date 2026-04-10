@@ -1,19 +1,19 @@
 :root {
   /* Background color */
-  --color-bg: #0a0a0a;
+  --color-bg: #d3bfb3;
 
   /* Header background color */
-  --color-head-bg: #625e5c;
+  --color-head-bg: #8b6e60;
 
   /* Logotype */
-  --color-logotype-bg: #2a2828;
-  --color-text-logotype: #c1bfb8;
+  --color-logotype-bg: #453127;
+  --color-text-logotype: #ffffff;
   --font-logotype-size: 1rem;
 
   /* Global menu */
-  --color-menu-bg: #5a5b5e;
+  --color-menu-bg: #453127;
   /* Links */
-  --color-link-bg: #78766e;
+  --color-link-bg: #ffffff;
   --color-link-hover: #fff;
   --color-link-active: #99958f;
   --border-radius-links: 1px;
@@ -28,11 +28,11 @@
   --font-sub1-size: 1rem;
 
   /* Headlines (color) */
-  --color-headline-bg: #4b4545;
+  --color-headline-bg: #f3e8d7;
 
   /* Tekst */
   --color-text: #000;
-  --color-text-inverted: #cdccc4;
+  --color-text-inverted: #ffffff;
 
   /* Andet tekst */
   --followup-text-size: 1rem;
@@ -57,5 +57,5 @@
   --font-weight-light: 200;
 
   /* Infographics background colors*/
-  --color-info-bg: #676161;
+  --color-info-bg: #ffffff;
 }
