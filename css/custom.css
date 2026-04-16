@@ -15,8 +15,8 @@
 
   /* Links */
   --color-link-bg: #2a2b30;
-  --color-link-hover: #ff4b3e;
-  --color-link-active: #ff7a1a;
+  --color-link-hover: #000000;
+  --color-link-active: #000000;
   --border-radius-links: 1px;
 
   /* Headlines (size)*/
@@ -29,7 +29,7 @@
   --font-sub1-size: 1rem;
 
   /* Headlines (color) */
-  --color-headline-bg: #222121;
+  --color-headline-bg: #2a2b30;
 
   /* Tekst */
   --color-text: #ffffff;
@@ -45,7 +45,7 @@
   --border-radius: 5px;
 
   /* Cards */
-  --color-card-bg: #1f2126;
+  --color-card-bg: #2a2b30;
   --color-card-bg-inverted: #111111;
   --color-cta-card-bg: #8f1414;
   --color-cta-card-bg-inverted: #d89200;
@@ -58,5 +58,5 @@
   --font-weight-light: 200;
 
   /* Infographics background colors*/
-  --color-info-bg: #393d47;
+  --color-info-bg: #7b808a;
 }
