@@ -40,62 +40,18 @@
         <h2>Overskrift</h2>
         <p>Tekst</p>
       </article>
-      <form id="webform"></form>
-      <form aria-label="Sign up form">
-        <div class="form-group">
-          <label for="first_name">First name</label>
-          <input aria-describedby="first_name-error" type="text" id="first_name" name="first_name" required />
-          <p class="error-message" id="first_name-error">Please enter a value</p>
-        </div>
+      <form id="webform">
 
-        <div class="form-group">
-          <label for="last_name">Last name</label>
-          <input aria-describedby="last_name-error" type="text" id="last_name" name="last_name" required />
-          <p class="error-message" id="last_name-error">Please enter a value</p>
-        </div>
-
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input aria-describedby="email-error" type="email" id="email" name="email" required />
-          <p class="error-message" id="email-error">Please enter a value</p>
-        </div>
-
-        <div class="form-group">
-          <label for="password">Password</label>
-          <p id="password-instruction">Password must be at least 8 characters</p>
-          <input aria-describedby="password-instruction password-error" type="password" id="password" name="password"
-            minlength="8" required />
-          <p class="error-message" id="password-error">Please enter a value</p>
-        </div>
-
-        <div class="form-group">
-          <label for="terms">
-            <input aria-describedby="accept_terms-error" type="checkbox" id="terms" name="accept_terms" value="yes"
-              required />
-            Accept terms
-          </label>
-          <p class="error-message" id="accept_terms-error">Please tick the box</p>
-        </div>
-
-        <button>Sign up</button>
       </form>
+
     </section>
     <section id="form-summary">
       <h2>Summary</h2>
-      <article>
-        <p class="placeholder">Opsummering</p>
-        <p>First name: <span id="first_output"></span></p>
-        <p>Last name: <span id="last_output"></span></p>
-        <p>Email: <span id="email_output"></span></p>
-        <p>Password: <span id="pass_output"></span></p>
-        <p>Terms accepted: <span id="terms_output"></span></p>
-        </div>
 
-      </article>
     </section>
   </main>
   <footer>
-    <script src="js/main.js"></script>
+
     <nav>
       <ul>
         <li><a href="#">link</a></li>
@@ -117,6 +73,7 @@
       </ul>
     </nav>
   </footer>
+  <script src="js/main.js"></script>
 </body>
 
 </html>
