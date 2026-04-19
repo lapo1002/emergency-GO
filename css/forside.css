@@ -26,7 +26,7 @@ main {
 /* LAYOUT */
 #content-wrapper {
   display: grid;
-  grid-template-columns: 2fr 1fr;
+  grid-template-columns: 2fr 1.2fr;
   gap: 2rem;
   padding: 2rem;
   align-items: start;
@@ -41,14 +41,15 @@ main {
 /* ARTIKLER */
 article {
   display: grid;
-  grid-template-columns: 90px 1fr;
+  grid-template-columns: 100px 1fr;
+  gap: 1rem;
   background-color: #8b909a;
-  padding: 1rem;
-  align-items: center;
+  padding: 0.8rem;
+  align-items: start;
 }
 
 article img {
-  width: 70px;
+  width: 100px;
   margin: auto;
 }
 
@@ -64,12 +65,13 @@ article p {
   color: white;
 }
 
-article a {
+article a,
+.news a {
   display: inline-block;
   margin-top: 1rem;
   background-color: #2c2f37;
   color: white;
-  padding: 0.5rem 1rem;
+  padding: 0.7rem 1.2rem;
   text-decoration: none;
 }
 
@@ -93,7 +95,7 @@ article a {
 
 .news p {
   margin: 0;
-  color: white;
+  color: rgb(0, 0, 0);
 }
 
 .news a {
@@ -103,4 +105,30 @@ article a {
   color: white;
   padding: 0.5rem 1rem;
   text-decoration: none;
+}
+
+[popover] {
+  background: whitesmoke;
+  padding: 1rem;
+  margin: auto;
+
+  translate: 0 -4rem;
+  opacity: 0;
+  transition: 0.3s;
+  transition-behavior: allow-discrete;
+
+  max-height: 80vh;
+}
+
+[popover]:popover-open {
+  translate: none;
+  opacity: 1;
+  transition: 3s;
+  transition-timing-function: var(--easing);
+}
+@starting-style {
+  [popover]:popover-open {
+    translate: 0 4rem;
+    opacity: 1;
+  }
 }

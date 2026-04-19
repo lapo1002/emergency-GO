@@ -8,9 +8,9 @@
   <link rel="stylesheet" href="css/fonts.css">
   <link rel="stylesheet" href="css/general.css">
   <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/forside.css">
   <link rel="stylesheet" href="css/burger.css">
   <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/forside.css">
   <link rel="icon" type="image/png" href="img/fav.png">
   <title>Emergency Site</title>
 </head>
@@ -47,7 +47,7 @@
     <div id="content-wrapper">
       <div id="left-column">
         <article>
-          <img src="img/dummy.svg" alt="nærkontakt">
+          <img src="img/nærkontakt.svg" alt="nærkontakt">
           <div>
             <h2>NÆRKONTAKT</h2>
             <p>Hvilken zone befinder du dig i?</p>
@@ -79,18 +79,62 @@
           <h2>BREAKING NEWS</h2>
 
           <div class="news">
-            <p>Ekstrem hedebølge rammer Europa</p>
-            <a href="#">Læs mere</a>
+            <p>Ekstrem hedebølge har ramt Mellemamerika</p>
+            <button popovertarget="news1">Læs mere</button>
+            <div id="news1" popover>
+              <h3>Ekstrem hedebølge rammer Mellemamerika</h3>
+              <p><strong>Temperaturer når rekordhøje niveauer, og millioner er ramt.
+                  Eksperter advarer om alvorlige konsekvenser for både mennesker og natur.</strong></p>
+
+              <p>En voldsom hedebølge har i 2032 ramt store dele af Mellemamerika, hvor temperaturer flere steder
+                overstiger 45 grader. Hospitaler melder om stigende antal tilfælde af hedeslag, især blandt ældre og
+                børn. Samtidig kæmper landbruget med tør jord og ødelagte afgrøder.
+
+                Forskere peger på global opvarmning som en væsentlig årsag til de ekstreme temperaturer. Hvis
+                udviklingen fortsætter, kan sådanne hedebølger blive endnu hyppigere i fremtiden.</p>
+
+
+              <button popovertarget="news1">Luk</button>
+            </div>
           </div>
 
           <div class="news">
             <p>Vandmangel i flere regioner</p>
-            <a href="#">Læs mere</a>
+            <button popovertarget="news2">Læs mere</button>
+            <div id="news2" popover>
+              <h3>Vandmangel i flere regioner</h3>
+              <p><strong>Flere steder i verden er der ikke nok vand til alle.
+                  Tørke og varme presser forsyningerne til det yderste.</strong></p>
+
+              <p>I 2032 oplever flere regioner alvorlig vandmangel, hvor både floder og søer er ved at tørre ud.
+                Mange familier har kun adgang til vand i få timer om dagen, og myndighederne har indført strenge regler
+                for,
+                hvor meget vand man må bruge.
+
+                Problemet skyldes blandt andet længere perioder uden regn og højere temperaturer, som får vandet til at
+                fordampe hurtigere. Eksperter advarer om, at vandmangel kan føre til konflikter og store udfordringer i
+                fremtiden, hvis ikke der bliver handlet hurtigt.</p>
+
+              <button popovertarget="news2">Luk</button>
+            </div>
           </div>
 
           <div class="news">
             <p>Skovbrande spreder sig hurtigt</p>
-            <a href="#">Læs mere</a>
+            <button popovertarget="news3">Læs mere</button>
+            <div id="news3" popover>
+              <h3>Skovbrande spreder sig hurtigt</h3>
+              <p><strong>Brande ude af kontrol tvinger tusindvis til at flygte.
+                  Tørke og varme gør situationen værre end nogensinde før.</strong></p>
+
+              <p>Flere store skovbrande spreder sig hurtigt i 2032 og ødelægger både natur og boligområder. Brandfolk
+                kæmper døgnet rundt, men de tørre forhold og kraftige vinde gør det svært at få flammerne under kontrol.
+
+                Tusindvis af mennesker er blevet evakueret, og mange har mistet deres hjem. Ifølge eksperter er de
+                hyppigere og mere intense brande et tydeligt tegn på global opvarmning, som skaber varmere og tørrere
+                klimaer.</p>
+              <button popovertarget="news3">Luk</button>
+            </div>
           </div>
         </section>
       </div>
