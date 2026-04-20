@@ -26,7 +26,7 @@ main {
 /* LAYOUT */
 #content-wrapper {
   display: grid;
-  grid-template-columns: 2fr 1.2fr;
+  grid-template-columns: 2fr 1.4fr;
   gap: 2rem;
   padding: 2rem;
   align-items: start;
@@ -46,6 +46,7 @@ article {
   background-color: #8b909a;
   padding: 0.8rem;
   align-items: start;
+  border-radius: 5px;
 }
 
 article img {
@@ -65,21 +66,20 @@ article p {
   color: white;
 }
 
-article a,
-.news a {
+article a {
   display: inline-block;
   margin-top: 1rem;
   background-color: #2c2f37;
   color: white;
   padding: 0.7rem 1.2rem;
   text-decoration: none;
+  border-radius: 999px;
 }
 
 /* HØJRE SIDE */
 #breaking-news {
   background-color: #8b909a;
   padding-bottom: 1rem;
-  border-radius: 0;
 }
 
 #breaking-news h2 {
@@ -89,35 +89,66 @@ article a,
   padding: 1rem;
 }
 
+.news h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.6rem;
+  font-weight: bold;
+  line-height: 1.2;
+  color: #111;
+}
+
 .news {
+  background-color: #d9dde5;
   padding: 1rem;
+  margin-bottom: 1rem;
 }
 
 .news p {
-  margin: 0;
-  color: rgb(0, 0, 0);
+  margin: 0 0 1.5rem 0;
+  line-height: 1.4;
+  color: #111;
+  font-size: 1.1rem;
 }
 
-.news a {
+.news button {
   display: inline-block;
   margin-top: 1rem;
   background-color: #2c2f37;
   color: white;
-  padding: 0.5rem 1rem;
-  text-decoration: none;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
 }
 
+/* Kortene lidt variation */
+.news:nth-of-type(2) {
+  background-color: #cfd4dd;
+}
+
+.news:nth-of-type(3) {
+  background-color: #d6d9e0;
+}
+
+.news:nth-of-type(4) {
+  background-color: #cfd4dd;
+}
+
+/* POPOVER */
 [popover] {
   background: whitesmoke;
-  padding: 1rem;
+  padding: 1.5rem;
   margin: auto;
+  border: none;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+  max-height: 80vh;
 
   translate: 0 -4rem;
   opacity: 0;
   transition: 0.3s;
   transition-behavior: allow-discrete;
-
-  max-height: 80vh;
 }
 
 [popover]:popover-open {
@@ -126,9 +157,47 @@ article a,
   transition: 3s;
   transition-timing-function: var(--easing);
 }
+
 @starting-style {
   [popover]:popover-open {
     translate: 0 4rem;
     opacity: 1;
   }
+}
+
+[popover] h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.teaser {
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.news img {
+  width: 100%;
+  max-height: 180px; /* begrænser højden */
+  object-fit: cover; /* beskærer pænt */
+  margin: 0.5rem 0;
+}
+
+[popover] p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: black;
+}
+
+[popover] button {
+  margin-top: 0.5rem;
+  background-color: #2c2f37;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+::backdrop {
+  background: rgba(0, 0, 0, 0.3);
 }
