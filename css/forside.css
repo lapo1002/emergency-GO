@@ -21,6 +21,7 @@ main {
 #top-section p {
   margin: 0;
   color: black;
+  font-size: 25px;
 }
 
 /* LAYOUT */
@@ -121,7 +122,6 @@ article a {
   border-radius: 999px;
 }
 
-/* Kortene lidt variation */
 .news:nth-of-type(2) {
   background-color: #cfd4dd;
 }
@@ -178,8 +178,8 @@ article a {
 
 .news img {
   width: 100%;
-  max-height: 180px; /* begrænser højden */
-  object-fit: cover; /* beskærer pænt */
+  max-height: 180px;
+  object-fit: cover;
   margin: 0.5rem 0;
 }
 

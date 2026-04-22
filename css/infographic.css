@@ -45,3 +45,27 @@
 #gule:hover {
   cursor: pointer;
 }
+
+/* knapper over infografik */
+
+.buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8rem;
+  padding-bottom: 1rem;
+}
+.buttons > button {
+  padding: 0.9rem 0.9rem;
+  color: white;
+  background-color: rgb(54, 54, 54);
+  margin: 0.25rem;
+  border-radius: 999px;
+  border: none;
+}
+
+.buttons > button:hover {
+  background-color: black;
+  cursor: pointer;
+  color: white;
+}

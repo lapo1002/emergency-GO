@@ -21,9 +21,10 @@
   margin: 0;
   padding: 0;
 }
+/* 
 #form-summary > *:not(:first-child) {
   margin: 0 clamp(1rem, 10%, 7rem);
-}
+} */
 #form-summary p {
   font-size: 0.8rem;
   line-height: 1.3;

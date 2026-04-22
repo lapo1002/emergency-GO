@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="css/burger.css">
   <link rel="stylesheet" href="css/cards.css">
   <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/register.css">
   <link rel="icon" type="image/png" href="img/fav.png">
   <title>Emergency Site</title>
 </head>
@@ -19,12 +20,14 @@
   <header>
     <nav>
       <div id="logotype-wrapper" class="logo">
-        <a href="index.html">LOGO-TYPE</a>
+        <a href="index.html">NØDSIGNAL</a>
       </div>
+
       <ul class="menu">
-        <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+        <li><a class="menuItem" href="instruction.html">Klimazoner</a></li>
         <li><a class="menuItem" href="register.html">Indberet</a></li>
       </ul>
+
       <button class="burger">
         <span class="line"></span>
         <span class="line"></span>
@@ -35,23 +38,71 @@
 
   <main>
     <h1>INDBERET</h1>
-    <section id="form-section">
-      <article id="form-info">
-        <h2>Overskrift</h2>
-        <p>Tekst</p>
-      </article>
-      <form id="webform">
 
+    <section id="form-section">
+
+      <article id="form-info">
+        <h2>Klima-rapportering</h2>
+        <p>Rapportér klimaforhold i dit område og hjælp med at overvåge krisen.</p>
+      </article>
+
+
+      <form id="webform" class="climate-form">
+        <div class="form-group">
+          <label for="location">Hvor befinder du dig?</label>
+          <input type="text" id="location" name="location" placeholder="Skriv by eller område">
+        </div>
+
+        <div class="form-group">
+          <label for="temperature">Temperatur (°C)</label>
+          <input type="number" id="temperature" name="temperature" placeholder="Fx 38°C">
+        </div>
+
+        <div class="form-group">
+          <label for="condition">Vælg klimaforhold</label>
+          <select id="condition" name="condition">
+            <option value="">Vælg en situation</option>
+            <option value="Hedebølge">Hedebølge</option>
+            <option value="Tørke">Tørke</option>
+            <option value="Oversvømmelse">Oversvømmelse</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="airquality">Luftkvalitet</label>
+          <select id="airquality" name="airquality">
+            <option value="">Vælg luftkvalitet</option>
+            <option value="God">God</option>
+            <option value="Moderat">Moderat</option>
+            <option value="Dårlig">Dårlig</option>
+            <option value="Farlig">Farlig</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="description">Ekstra beskrivelse</label>
+          <textarea id="description" name="description"></textarea>
+        </div>
+
+        <button type="submit">Send rapport</button>
       </form>
+
 
     </section>
     <section id="form-summary">
-      <h2>Summary</h2>
-
+      <h2>Dine svar</h2>
+      <div class="summary-content">
+        <p><strong>Lokation:</strong> <span id="summary-location"></span></p>
+        <p><strong>Temperatur:</strong> <span id="summary-temperature"></span></p>
+        <p><strong>Klimaforhold:</strong> <span id="summary-condition"></span></p>
+        <p><strong>Luftkvalitet:</strong> <span id="summary-airquality"></span></p>
+        <p><strong>Beskrivelse:</strong> <span id="summary-description"></span></p>
+      </div>
     </section>
-  </main>
-  <footer>
 
+  </main>
+
+  <footer>
     <nav>
       <ul>
         <li><a href="#">link</a></li>
@@ -59,12 +110,14 @@
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
       </ul>
+
       <ul>
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
       </ul>
+
       <ul>
         <li><a href="#">link</a></li>
         <li><a href="#">link</a></li>
@@ -73,6 +126,7 @@
       </ul>
     </nav>
   </footer>
+
   <script src="js/main.js"></script>
 </body>
 
