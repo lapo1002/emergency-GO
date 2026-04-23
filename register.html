@@ -51,31 +51,35 @@
         <div class="form-group">
           <label for="location">Hvor befinder du dig?</label>
           <input required type="text" id="location" name="location" placeholder="Skriv by eller område">
+          <p class="error-message">Please enter value</p>
         </div>
 
         <div class="form-group">
           <label for="temperature">Temperatur (°C)</label>
-          <input type="number" id="temperature" name="temperature" placeholder="Fx 38°C">
+          <input required type="number" id="temperature" name="temperature" placeholder="Fx 38°C">
+          <p class="error-message">Please enter value</p>
         </div>
 
         <div class="form-group">
           <label for="condition">Vælg klimaforhold</label>
-          <select id="condition" name="condition">
+          <select required id="condition" name="condition">
             <option value="">Vælg en situation</option>
             <option value="Hedebølge">Hedebølge</option>
             <option value="Tørke">Tørke</option>
             <option value="Oversvømmelse">Oversvømmelse</option>
+            <p class="error-message">Please enter value</p>
           </select>
         </div>
 
         <div class="form-group">
           <label for="airquality">Luftkvalitet</label>
-          <select id="airquality" name="airquality">
+          <select required id="airquality" name="airquality">
             <option value="">Vælg luftkvalitet</option>
             <option value="God">God</option>
             <option value="Moderat">Moderat</option>
             <option value="Dårlig">Dårlig</option>
             <option value="Farlig">Farlig</option>
+            <p class="error-message">Please enter value</p>
           </select>
         </div>
 
