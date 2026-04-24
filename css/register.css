@@ -89,3 +89,24 @@
   cursor: pointer;
   border-radius: 999px;
 }
+
+.error-message {
+  display: none;
+  color: red;
+}
+
+.form-group:has(:user-invalid) {
+  .error-message {
+    display: block;
+  }
+  input {
+    outline: 2px solid red;
+  }
+}
+
+.form-group:has(:required) {
+  label::after {
+    content: " *";
+    color: red;
+  }
+}

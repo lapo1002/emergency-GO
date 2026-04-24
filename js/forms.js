@@ -21,4 +21,12 @@ function printdata() {
   const data = new FormData(form);
   document.querySelector("#summary-location").textContent =
     data.get("location");
+  document.querySelector("#summary-temperature").textContent =
+    data.get("temperature");
+  document.querySelector("#summary-condition").textContent =
+    data.get("condition");
+  document.querySelector("#summary-airquality").textContent =
+    data.get("airquality");
+  document.querySelector("#summary-description").textContent =
+    data.get("description");
 }
